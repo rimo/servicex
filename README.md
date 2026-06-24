@@ -18,8 +18,8 @@ package main
 
 import (
   "log"
-  "github.com/rimoapp/servicex"
-  "github.com/rimoapp/yourapp/server" // code is in your app
+  "github.com/rimo/servicex"
+  "github.com/rimo/yourapp/server" // code is in your app
 )
 
 func main() {
@@ -37,7 +37,7 @@ func main() {
 package server
 
 import (
-  "github.com/rimoapp/servicex"
+  "github.com/rimo/servicex"
 )
 
 // Run runs server on :8080 unless a PORT environment variable was defined.
