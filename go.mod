@@ -1,4 +1,4 @@
-module github.com/rimoapp/servicex
+module github.com/rimo/servicex
 
 go 1.16
 
