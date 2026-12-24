@@ -1,6 +1,6 @@
 module github.com/rimo/servicex
 
-go 1.26.11
+go 1.26.12
 
 require (
 	cloud.google.com/go/logging v1.13.1
